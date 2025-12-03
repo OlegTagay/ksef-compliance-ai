@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Faktura xmlns="http://ksef.mf.gov.pl/wzor/2023/06/29/11048/">
+    <Naglowek>
+        <KodWaluty>PLN</KodWaluty>
+        <DataWystawienia>2025-01-01</DataWystawienia>
+    </Naglowek>
+    <Podmiot1>
+        <DaneIdentyfikacyjne>
+            <NIP>1234563218</NIP>
+        </DaneIdentyfikacyjne>
+    </Podmiot1>
+    <Podmiot2>
+        <DaneIdentyfikacyjne>
+            <NIP>8567346215</NIP>
+        </DaneIdentyfikacyjne>
+    </Podmiot2>
+    <Fa>
+        <P_1>Test Invoice</P_1>
+        <P_2>2025-01-01</P_2>
+        <P_13_1>100.00</P_13_1>
+        <P_14_1>23.00</P_14_1>
+    </Fa>
+</Faktura>
